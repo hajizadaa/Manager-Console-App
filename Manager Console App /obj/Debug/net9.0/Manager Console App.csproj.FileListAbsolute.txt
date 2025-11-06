@@ -1,0 +1,14 @@
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /bin/Debug/net9.0/Manager Console App
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /bin/Debug/net9.0/Manager Console App.deps.json
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /bin/Debug/net9.0/Manager Console App.runtimeconfig.json
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /bin/Debug/net9.0/Manager Console App.dll
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /bin/Debug/net9.0/Manager Console App.pdb
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /obj/Debug/net9.0/Manager Console App.GeneratedMSBuildEditorConfig.editorconfig
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /obj/Debug/net9.0/Manager Console App.AssemblyInfoInputs.cache
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /obj/Debug/net9.0/Manager Console App.AssemblyInfo.cs
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /obj/Debug/net9.0/Manager Console App.csproj.CoreCompileInputs.cache
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /obj/Debug/net9.0/Manager Console App.dll
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /obj/Debug/net9.0/refint/Manager Console App.dll
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /obj/Debug/net9.0/Manager Console App.pdb
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /obj/Debug/net9.0/Manager Console App.genruntimeconfig.cache
+/Users/asifhajizade/Desktop/BPA202/Current/Manager Console App /Manager Console App /obj/Debug/net9.0/ref/Manager Console App.dll
